@@ -1,7 +1,7 @@
 {
-  "name": "matthew-bday-cake",
+  "name": "happybdaybro",
   "version": "0.1.0",
-  "homepage": "https://tinabyte.github.io/bdaycakee",
+  "homepage": "https://github.com/rosidijourneycode/happybdaybro.git",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
